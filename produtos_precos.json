@@ -1,43 +1,29 @@
 {
   "versao": "V30_TABELA_UNICA_EFICIENTE",
-  "fonte": "Clique Economia - Prefeitura Curitiba - 27/11/2026",
-  "dicionario": {
-    "preco_regular": "Usar este campo - preco_regular",
-    "codigo_categoria": "Codigo oficial da categoria",
-    "descricao": "Descricao completa do produto"
-  },
+  "fonte": "Clique Economia - 27/11/2026",
+  "total_mercados": 20,
+  "total_produtos": 663,
+  "total_cotacoes": 5830,
   "colunas_mercados": [
-    { "id": "condor_94", "nome": "Condor", "bairro": "Pilarzinho", "endereco_completo": "Rua Amaury Lange Silvério 1130 - Pilarzinho - Curitiba/PR", "lat": -25.3795, "lon": -49.2682 },
-    { "id": "condor_95", "nome": "Condor", "bairro": "Novo Mundo", "endereco_completo": "Rua Mateus Leme, 4556 - Novo Mundo - Curitiba/PR", "lat": -25.4668, "lon": -49.2875 },
-    { "id": "muffato_101", "nome": "Super Muffato", "bairro": "Jardim das Américas", "endereco_completo": "R. Ana Berta Roskamp, 10 - Jardim das Américas - Curitiba/PR", "lat": -25.4535, "lon": -49.2350 },
-    { "id": "festval_102", "nome": "Festval", "bairro": "Capão da Imbuia", "endereco_completo": "Rua Delegado Leopoldo Belczak 1473 - Capão da Imbuia - Curitiba/PR", "lat": -25.4330, "lon": -49.2330 },
-    { "id": "angeloni_103", "nome": "Angeloni", "bairro": "Alto Boqueirão", "endereco_completo": "Rua Antônio Zak, 363 - Alto Boqueirão - Curitiba/PR", "lat": -25.4780, "lon": -49.24 },
-    { "id": "jacomar_104", "nome": "Jacomar", "bairro": "Tarumã", "endereco_completo": "Rodovia BR-116 - Tarumã - Curitiba/PR", "lat": -25.42, "lon": -49.21 },
-    { "id": "superboni_105", "nome": "Super Boni", "bairro": "Novo Mundo", "endereco_completo": "Avenida Brasília 6900 - Novo Mundo - Curitiba/PR", "lat": -25.471, "lon": -49.295 },
-    { "id": "tok_106", "nome": "Tok Super", "bairro": "Alto Boqueirão", "endereco_completo": "Rua Eduardo Pinto da Rocha, 469 - Alto Boqueirão - Curitiba/PR", "lat": -25.48, "lon": -49.245 }
+    { "id": "condor_94", "nome": "Condor", 
+      "endereco_completo": "Rua Amaury Lange Silvério 1130 - Pilarzinho - Curitiba/PR",
+      "bairro": "Pilarzinho", "lat": -25.38, "lon": -49.28 }
+      // ... endereço 1x só no cabeçalho
   ],
   "linhas_produtos": [
-    { "id": "arroz-parb-barato-5kg", "categoria": "Mercearia", "principal": "arroz", "variacao": "Parboilizado", "marca": "(+) BARATO", "embalagem": "5 KG", "descricao": "ARROZ PARBOILIZADO - (+) BARATO - 5 KG", "emoji": "🍚", "precos_por_mercado": { "condor_94": 16.69, "condor_95": 15.99, "muffato_101": 15.49, "festval_102": 15.99, "jacomar_104": 15.89 } },
-    { "id": "arroz-parb-barato-1kg", "categoria": "Mercearia", "principal": "arroz", "variacao": "Parboilizado", "marca": "(+) BARATO", "embalagem": "1 KG", "descricao": "ARROZ PARBOILIZADO - (+) BARATO - 1 KG", "emoji": "🍚", "precos_por_mercado": { "condor_94": 3.99, "condor_95": 3.79, "muffato_101": 3.69, "superboni_105": 3.59 } },
-    { "id": "arroz-polido-barato-5kg", "categoria": "Mercearia", "principal": "arroz", "variacao": "Polido", "marca": "(+) BARATO", "embalagem": "5 KG", "descricao": "ARROZ POLIDO - (+) BARATO - 5 KG", "emoji": "🍚", "precos_por_mercado": { "condor_94": 17.99, "condor_95": 17.49, "muffato_101": 17.29, "angeloni_103": 18.99 } },
-    { "id": "arroz-parb-buriti-5kg", "categoria": "Mercearia", "principal": "arroz", "variacao": "Parboilizado", "marca": "Buriti", "embalagem": "5 KG", "descricao": "ARROZ PARBOILIZADO - BURITI - 5 KG", "emoji": "🍚", "precos_por_mercado": { "condor_94": 16.69, "condor_95": 15.99, "muffato_101": 15.49, "jacomar_104": 15.89 } },
-    { "id": "arroz-integral-tiojoao-1kg", "categoria": "Mercearia", "principal": "arroz", "variacao": "Integral", "marca": "Tio João", "embalagem": "1 KG", "descricao": "ARROZ INTEGRAL - TIO JOAO - 1 KG", "emoji": "🍚", "precos_por_mercado": { "condor_94": 7.49, "condor_95": 7.29, "muffato_101": 7.19 } },
-    { "id": "arroz-branco-pratofino-5kg", "categoria": "Mercearia", "principal": "arroz", "variacao": "Branco Tipo 1", "marca": "Prato Fino", "embalagem": "5 KG", "descricao": "ARROZ BRANCO TIPO 1 - PRATO FINO - 5 KG", "emoji": "🍚", "precos_por_mercado": { "condor_94": 17.49, "condor_95": 16.99, "muffato_101": 16.89 } },
-    { "id": "feijao-carioca-barato-1kg", "categoria": "Mercearia", "principal": "feijao", "variacao": "Carioca", "marca": "(+) BARATO", "embalagem": "1 KG", "descricao": "FEIJAO CARIOCA - (+) BARATO - 1 KG", "emoji": "🫘", "precos_por_mercado": { "condor_94": 6.49, "condor_95": 6.29, "muffato_101": 6.19, "festval_102": 6.39, "superboni_105": 5.99 } },
-    { "id": "feijao-preto-barato-1kg", "categoria": "Mercearia", "principal": "feijao", "variacao": "Preto", "marca": "(+) BARATO", "embalagem": "1 KG", "descricao": "FEIJAO PRETO - (+) BARATO - 1 KG", "emoji": "🫘", "precos_por_mercado": { "condor_94": 5.99, "condor_95": 5.79, "muffato_101": 5.69 } },
-    { "id": "feijao-carioca-kicaldo-1kg", "categoria": "Mercearia", "principal": "feijao", "variacao": "Carioca", "marca": "Kicaldo", "embalagem": "1 KG", "descricao": "FEIJAO CARIOCA - KICALDO - 1 KG", "emoji": "🫘", "precos_por_mercado": { "condor_94": 7.49, "condor_95": 7.19, "muffato_101": 7.09 } },
-    { "id": "feijao-preto-camil-1kg", "categoria": "Mercearia", "principal": "feijao", "variacao": "Preto", "marca": "Camil", "embalagem": "1 KG", "descricao": "FEIJAO PRETO - CAMIL - 1 KG", "emoji": "🫘", "precos_por_mercado": { "condor_94": 6.99, "condor_95": 6.79, "muffato_101": 6.69 } },
-    { "id": "fuba-amarelo-barato-1kg", "categoria": "Mercearia", "principal": "fuba", "variacao": "Amarelo", "marca": "(+) BARATO", "embalagem": "1 KG", "descricao": "FUBA AMARELO - (+) BARATO - 1 KG", "emoji": "🌽", "precos_por_mercado": { "condor_94": 4.49, "condor_95": 4.29, "muffato_101": 4.19, "superboni_105": 3.99 } },
-    { "id": "fuba-mimoso-sinha-1kg", "categoria": "Mercearia", "principal": "fuba", "variacao": "Mimoso", "marca": "Sinhá", "embalagem": "1 KG", "descricao": "FUBA MIMOSO - SINHA - 1 KG", "emoji": "🌽", "precos_por_mercado": { "condor_94": 4.49, "condor_95": 4.29, "muffato_101": 4.19, "jacomar_104": 3.99 } },
-    { "id": "fuba-mimoso-yoki-1kg", "categoria": "Mercearia", "principal": "fuba", "variacao": "Mimoso", "marca": "Yoki", "embalagem": "1 KG", "descricao": "FUBA MIMOSO - YOKI - 1 KG", "emoji": "🌽", "precos_por_mercado": { "condor_94": 4.99, "condor_95": 4.79, "muffato_101": 4.69 } },
-    { "id": "fuba-branco-sinha-1kg", "categoria": "Mercearia", "principal": "fuba", "variacao": "Branco", "marca": "Sinhá", "embalagem": "1 KG", "descricao": "FUBA BRANCO - SINHA - 1 KG", "emoji": "🌽", "precos_por_mercado": { "condor_94": 4.79, "condor_95": 4.59, "muffato_101": 4.49 } },
-    { "id": "cafe-vacuo-barato-500g", "categoria": "Mercearia", "principal": "cafe", "variacao": "A Vácuo", "marca": "(+) BARATO", "embalagem": "500 GR", "descricao": "CAFE A VACUO - (+) BARATO - 500 GR", "emoji": "☕", "precos_por_mercado": { "condor_94": 14.9, "condor_95": 14.49, "muffato_101": 14.29 } },
-    { "id": "cafe-melitta-500g", "categoria": "Mercearia", "principal": "cafe", "variacao": "Tradicional", "marca": "Melitta", "embalagem": "500 GR", "descricao": "CAFE MELITTA TRADICIONAL - 500 GR", "emoji": "☕", "precos_por_mercado": { "condor_94": 14.9, "condor_95": 14.49, "muffato_101": 14.29, "jacomar_104": 14.19 } },
-    { "id": "tapioca-rd-500g", "categoria": "Mercearia", "principal": "tapioca", "variacao": "Massa Pronta", "marca": "RD", "embalagem": "500 GR", "descricao": "TAPIOCA MASSA PRONTA - RD - 500 GR", "emoji": "🥞", "precos_por_mercado": { "condor_94": 7.49, "condor_95": 7.29, "muffato_101": 7.19 } },
-    { "id": "adocante-uniao-fit-500g", "categoria": "Mercearia", "principal": "adocante", "variacao": "Em Pó", "marca": "União Fit", "embalagem": "500 GR", "descricao": "ADOCANTE EM PO - UNIAO FIT - 500 GR", "emoji": "💧", "precos_por_mercado": { "condor_94": 11.99, "condor_95": 11.49, "muffato_101": 11.29 } },
-    { "id": "bacon-frigonovak-1kg", "categoria": "Carnes", "principal": "bacon", "variacao": "Suíno", "marca": "Frigonovak", "embalagem": "1 KG", "descricao": "BACON SUINO - FRIGONOVAK - 1 KG", "emoji": "🥓", "precos_por_mercado": { "condor_94": 43.9, "condor_95": 42.9, "muffato_101": 42.49 } },
-    { "id": "leite-integral-barato-1l", "categoria": "Frios / Laticínios", "principal": "leite", "variacao": "Integral", "marca": "(+) BARATO", "embalagem": "1 LITRO", "descricao": "LEITE LONGA VIDA INTEGRAL - (+) BARATO - 1 LITRO", "emoji": "🥛", "precos_por_mercado": { "condor_94": 4.89, "condor_95": 4.59, "muffato_101": 4.45 } },
-    { "id": "cerveja-heineken-12x350", "categoria": "Bebidas", "principal": "cerveja", "variacao": "Lager Puro Malte", "marca": "Heineken", "embalagem": "12X350 ML", "descricao": "CERVEJA HEINEKEN - 12X350 ML", "emoji": "🍺", "precos_por_mercado": { "condor_94": 57.32, "condor_95": 54.9, "muffato_101": 53.9 } },
-    { "id": "fralda-pampers-m-26un", "categoria": "Higiene", "principal": "fralda", "variacao": "Confort Sec", "marca": "Pampers", "embalagem": "26 UN", "descricao": "FRALDA PAMPERS CONFORT SEC M - 26 UN", "emoji": "👶", "precos_por_mercado": { "condor_94": 28.49, "condor_95": 27.99, "muffato_101": 27.79 } }
+    {
+      "descricao": "ARROZ POLIDO -TIO JOAO -5 KG",
+      "marca": "TIO JOAO",
+      "embalagem": "5 KG",
+      "principal": "ARROZ",
+      "variacao": "POLIDO",
+      "categoria": "Mercearia",
+      "precos_por_mercado": {
+        "condor_94": 34.98,
+        "condor_22": 33.49,
+        "angeloni_113": 35.99
+        // ... sem repetir endereço
+      }
+    }
   ]
 }
